@@ -1,0 +1,8 @@
+.git
+.gitignore
+*.iso
+*.qcow2
+*.qcow2.*
+*.log
+windows_data/
+windows_iso/
